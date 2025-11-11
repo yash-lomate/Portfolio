@@ -1,4 +1,4 @@
-# Yash Lomate — AI/ML Portfolio
+# Yash Lomate ï¿½ AI/ML Portfolio
 
 A premium, Resend-inspired static portfolio website showcasing AI/ML expertise, projects, and experience.
 
@@ -124,7 +124,7 @@ Your site will be live at: \https://yourusername.github.io/portfolio\
 
 ## License
 
-Personal portfolio — feel free to fork and customize for your own use.
+Personal portfolio ï¿½ feel free to fork and customize for your own use.
 
 ---
 
